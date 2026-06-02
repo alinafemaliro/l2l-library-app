@@ -1,0 +1,23 @@
+# Python / data pipeline
+kobo_env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Data files (may contain PII)
+*.csv
+*.xlsx
+*.xls
+*.log
+
+# Reports (generated)
+*.md
+
+# macOS
+.DS_Store
+
+# Library app — handled by its own .gitignore
+library-app/node_modules/
+library-app/dist/
+library-app/.env
